@@ -1,6 +1,6 @@
 # C Programming Lab Assignments
 
-A collection of 22 foundational to intermediate C programming solutions completed at **Symbiosis Institute of Technology (SIT), Nagpur** (`2026-30-CSE-A`).
+A collection of 22 foundational to intermediate C programming solutions completed at **Dnyaneshwar Pise** (`2026-30-CSE-A`).
 
 ## 📋 Experiments Overview
 
